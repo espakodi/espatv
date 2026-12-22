@@ -23,11 +23,11 @@ Addon todo en uno para contenido en castellano: TDT, RTVE a la carta, YouTube, D
 1. Descarga el `.zip` desde [github.com/espakodi/espatv/releases](https://github.com/espakodi/espatv/releases)
 2. En Kodi ve a **Add-ons** → icono de paquete → **Instalar desde archivo ZIP** → selecciona el archivo
 
-## Verificación de integridad — v5.5.0
+## Verificación de integridad — v5.8.0
 
 ```
-MD5:    66f26bdd92c7f81a345434b51cb9c443
-SHA256: 62aab6995f0eaf54df4adde40207d8799473c709ac5ee4ddc6b31f881efe69e2
+MD5:    f3487071f879d931aacbc438ca3927d2
+SHA256: 447ee1cdc435479609065c622c3f8f89e12e5f40667f5b873bd4b48ca8502a36
 ```
 
 <p align="left">
